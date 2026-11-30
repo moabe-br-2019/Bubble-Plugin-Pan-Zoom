@@ -1,0 +1,12 @@
+{
+    "categories": {
+        "0": "media"
+    },
+    "data_tracked": false,
+    "description": "Panzoom is a small library  to add panning and zooming functionality to an element. Rather than using absolute positioning or setting width and height, Panzoom uses CSS transforms to take advantage of hardware/GPU acceleration in the browser, which means the element can be anything: an image, a video, an iframe, a canvas, text, WHATEVER.",
+    "image": "//s3.amazonaws.com/appforest_uf/f1675181899835x167621306597862460/Screen%20Detector%20%282%29.png",
+    "license": "open_source",
+    "name": "Pan Zoom",
+    "platforms_new": "web",
+    "plugin_instructions": "Put a panZoom element on the page and reference the HTML ID of the element that you want to zoom."
+}

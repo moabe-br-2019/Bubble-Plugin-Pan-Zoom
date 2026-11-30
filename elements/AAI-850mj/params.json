@@ -1,0 +1,63 @@
+{
+    "add_is_visible": true,
+    "category": "visual elements",
+    "default_dim": {
+        "height": 10,
+        "width": 10
+    },
+    "display": "panZoom",
+    "fields": {
+        "AAH": {
+            "caption": "id",
+            "editor": "DynamicValue",
+            "name": "id",
+            "rank": 0,
+            "value": "text"
+        },
+        "AAK": {
+            "caption": "smooth scroll",
+            "default_val": true,
+            "editor": "DynamicValue",
+            "name": "smooth_scroll",
+            "rank": 1,
+            "value": "boolean"
+        },
+        "AAu": {
+            "caption": "Min zoom",
+            "editor": "DynamicValue",
+            "name": "min_zoom",
+            "rank": 2,
+            "value": "number"
+        },
+        "AAv": {
+            "caption": "Max Zoom",
+            "editor": "DynamicValue",
+            "name": "max_zoom",
+            "rank": 3,
+            "value": "number"
+        },
+        "AAw": {
+            "caption": "Initial Zoom",
+            "default_val": 1,
+            "editor": "DynamicValue",
+            "name": "initial_zoom",
+            "rank": 4,
+            "value": "number"
+        }
+    },
+    "has_reset_fn": false,
+    "icon": "ion-android-checkbox-blank",
+    "property_applications": {
+        "resizable": true
+    },
+    "states": {
+        "AAJ": {
+            "caption": "isPaused",
+            "initialization_code": {
+                "fn": "function(properties, context) {\n\n\n\n}"
+            },
+            "name": "ispaused",
+            "value": "boolean"
+        }
+    }
+}

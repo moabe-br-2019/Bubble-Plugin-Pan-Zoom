@@ -1,0 +1,12 @@
+{
+    "caption": "ZoomPara",
+    "fields": {
+        "AAt": {
+            "caption": "scale",
+            "editor": "DynamicValue",
+            "name": "scale",
+            "rank": 0,
+            "value": "number"
+        }
+    }
+}
